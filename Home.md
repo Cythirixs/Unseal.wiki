@@ -21,13 +21,13 @@ Welcome to the Unseal wiki!
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+Draw the symbols that are displayed on the screen to unseal poison battles that are used to defeat monsters that attempt to attack you. A endless game where the goal is to survive as long as possible and try to get a high score.
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+A shape or symbol will appear on screen, use your finger to draw the same shape, this is the core game mechanic 
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+Endless dungeon like game where the game gets harder and harder as the monsters get stronger and increase in number
 
 [Back to top ^](#)
 
