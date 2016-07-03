@@ -36,17 +36,25 @@ Endless dungeon like game where the game gets harder and harder as the monsters 
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* Main Menu 
+* GameScene
 
 #### Controls/Input
-[describe the control scheme used in the game]
+* Use buttons to access game scenes and main menu along with options 
+* In game play use finger to draw the shapes that are displayed on screen to kill monsters
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  * GameScene
+  * Main Menu
+  * Poison (to get different types of poison with different number of seals and different looks etc.)
+  * Symbols
 * SKS
-  * [list SKS files you will need to create]
-
+  * Main Menu
+  * Monster
+  * Poison
+  * Seal
+  * Animations
 [Back to top ^](#)
 
 ---
@@ -56,11 +64,15 @@ Endless dungeon like game where the game gets harder and harder as the monsters 
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+* Finish planning 
+* Create all scenes and classes
+* Start on the game
+* Complete all scenes with basic shapes
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* Finish coding 
+* Art?
 
 #### Week 3
 * [goals for the week]
