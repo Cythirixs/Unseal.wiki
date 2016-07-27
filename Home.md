@@ -51,7 +51,7 @@ Endless dungeon like game where the game gets harder and harder as the monsters 
   * MainScene
   * EntityManager 
 
-*Gesture
+* Gesture
   * DrawView 
   * DrawingHandler 
   - Lightning
