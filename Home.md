@@ -1,4 +1,4 @@
-Welcome to the Unseal wiki!
+Welcome to the Eyes Open wiki!
 ## Table of Contents
   * [Game Design](#game-design)
     * [Objective](#objective)
@@ -21,10 +21,10 @@ Welcome to the Unseal wiki!
 ### Game Design
 
 #### Objective
-Draw the symbols that are displayed on the screen to unseal poison bottles that are used to defeat monsters that attempt to attack you. A endless game where the goal is to survive as long as possible and try to get a high score.
+Draw symbols to destroy monsters to progress through the forest
 
 #### Gameplay Mechanics
-A shape or symbol will appear on screen, use your finger to draw the same shape, this is the core game mechanic 
+A shape or symbol will appear on screen, use your finger to draw the same shape, this is the core game mechanic. Change to different spells by toggling buttons to destroy certain types of monsters. 
 
 #### Level Design
 Endless dungeon like game where the game gets harder and harder as the monsters get stronger and increase in number, you must draw faster and faster to keep up with the swarms of monsters.
@@ -42,20 +42,63 @@ Endless dungeon like game where the game gets harder and harder as the monsters 
 #### Controls/Input
 * Use buttons to access game scenes and main menu along with options 
 * In game play use finger to draw the shapes that are displayed on screen to kill monsters
+* toggle buttons to change spells
 
 #### Classes/SKS
 * Classes
-  * GameScene
-  * Main Menu
-  * Poison (to get different types of poison with different number of seals and different looks etc.)
-  * Symbols (each symbol needs an individual class)
+  * GameViewController 
+  * GameScene  
+  * MainScene
+  * EntityManager 
+
+-Gesture
+  * DrawView 
+  * DrawingHandler 
+  - Lightning
+   * LightningGestureRecognizer
+  - V
+   * VFit
+   * VGestureRecognizer
+  - Infinity
+   * InfinityFit
+   * InfinityGestureRecognizer
+  - Hourglass
+   * HourglassFit
+   * HourglassGestureRecognizer
+  - Leaf
+   * LeafGestureRecognizer
+  - Line
+   * LineFit
+   * HorizontalGestureRecognizer
+   * VerticalGestureRecognizer
+  - Circle
+   * CircleFit
+   * CircleGestureRecognizer
+- Entities
+ * EntityManager
+ * Monster
+ * Sprout
+ * Flower
+ * Mushroom
+ * Froguana
+ * Eye
+
 * SKS
   * Main Scene
   * Game Scene
-  * Monster(s)
-  * Poison
-  * Seal
-  * Animations
+  * Flower
+  * Sprout
+  * Froguana
+  * MobActions
+  * cursor
+  * Eye
+  * SpellActions
+  * Spell1
+  * Spell2
+  * Spell3
+  * Spell4
+  * Spell5
+ 
 [Back to top ^](#)
 
 ---
@@ -84,14 +127,12 @@ _finishing a playable build_
 #### Week 4
 _starting the polish_
 * [goals for the week]
-* polish!
-* add art, animations
-* transitions
-* tutorial at the beginning of the game
+* Main Menu scene
+* more polishing and stuff
 
 #### Week 5
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
-* more polish?
+* more polish
 
 [Back to top ^](#)
