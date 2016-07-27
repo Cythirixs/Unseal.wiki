@@ -55,25 +55,19 @@ Endless dungeon like game where the game gets harder and harder as the monsters 
   * DrawView 
   * DrawingHandler 
   * Lightning
-   * LightningGestureRecognizer
-  * V
-   * VFit
-   * VGestureRecognizer
-  * Infinity
-   * InfinityFit
-   * InfinityGestureRecognizer
-  * Hourglass
-   * HourglassFit
-   * HourglassGestureRecognizer
-  * Leaf
-   * LeafGestureRecognizer
-  * Line
-   * LineFit
-   * HorizontalGestureRecognizer
-   * VerticalGestureRecognizer
-  * Circle
-   * CircleFit
-   * CircleGestureRecognizer
+  * LightningGestureRecognizer
+  * VFit
+  * VGestureRecognizer
+  * InfinityFit
+  * InfinityGestureRecognizer
+  * HourglassFit
+  * HourglassGestureRecognizer
+  * LeafGestureRecognizer
+  * LineFit
+  * HorizontalGestureRecognizer
+  * VerticalGestureRecognizer
+  * CircleFit
+  * CircleGestureRecognizer
 - Entities
  * EntityManager
  * Monster
