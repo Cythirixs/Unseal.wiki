@@ -85,20 +85,24 @@ Endless dungeon like game where the game gets harder and harder as the monsters 
      * Eye
 
 * SKS
-  * Main Scene
-  * Game Scene
-  * Flower
-  * Sprout
-  * Froguana
-  * MobActions
-  * cursor
-  * Eye
-  * SpellActions
-  * Spell1
-  * Spell2
-  * Spell3
-  * Spell4
-  * Spell5
+
+  * Scenes
+        * Main Scene
+        * Game Scene
+  * Entities
+        * MobActions
+        * Flower
+        * Sprout
+        * Froguana
+        * cursor
+        * Eye
+  * Spells
+        * SpellActions
+        * Spell1
+        * Spell2
+        * Spell3
+        * Spell4
+        * Spell5
  
 [Back to top ^](#)
 
