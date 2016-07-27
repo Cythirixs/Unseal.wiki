@@ -113,21 +113,20 @@ Endless dungeon like game where the game gets harder and harder as the monsters 
 
 #### Week 1
 _finishing a playable build_
-* Code Symbol Classes, at least finish one, maybe only do one.
-* Start game scene
+* Code Symbol Classes
+* Finish coding most symbols
 
 #### Week 2
 * [goals for the week]
-* Code more symbols
+* Finish symbol recoginzers
 * Finish basic core game mechanics
-* Do Main Scene
-* Start on characters (monsters, poison bottles, etc.)
+* Start on characters (monsters, symbols, etc.)
 
 #### Week 3
 * [goals for the week, should be finishing all core gameplay]
 * Finish core gameplay
-* have completed 
 * play test with some subjects 
+* polish, replace images
 
 #### Week 4
 _starting the polish_
