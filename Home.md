@@ -54,24 +54,24 @@ Endless dungeon like game where the game gets harder and harder as the monsters 
 * Gesture
   * DrawView 
   * DrawingHandler 
-  - Lightning
+  * Lightning
    * LightningGestureRecognizer
-  - V
+  * V
    * VFit
    * VGestureRecognizer
-  - Infinity
+  * Infinity
    * InfinityFit
    * InfinityGestureRecognizer
-  - Hourglass
+  * Hourglass
    * HourglassFit
    * HourglassGestureRecognizer
-  - Leaf
+  * Leaf
    * LeafGestureRecognizer
-  - Line
+  * Line
    * LineFit
    * HorizontalGestureRecognizer
    * VerticalGestureRecognizer
-  - Circle
+  * Circle
    * CircleFit
    * CircleGestureRecognizer
 - Entities
