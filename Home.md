@@ -46,36 +46,37 @@ Endless dungeon like game where the game gets harder and harder as the monsters 
 
 #### Classes/SKS
 * Classes
-  * GameViewController 
-  * GameScene  
-  * MainScene
-  * EntityManager 
+    * Views
+      * GameViewController 
+      * GameScene  
+      * MainScene
+      * EntityManager 
 
-* Gesture
-  * DrawView 
-  * DrawingHandler 
-  * Lightning
-  * LightningGestureRecognizer
-  * VFit
-  * VGestureRecognizer
-  * InfinityFit
-  * InfinityGestureRecognizer
-  * HourglassFit
-  * HourglassGestureRecognizer
-  * LeafGestureRecognizer
-  * LineFit
-  * HorizontalGestureRecognizer
-  * VerticalGestureRecognizer
-  * CircleFit
-  * CircleGestureRecognizer
-- Entities
- * EntityManager
- * Monster
- * Sprout
- * Flower
- * Mushroom
- * Froguana
- * Eye
+    * Gesture
+      * DrawView 
+      * DrawingHandler 
+      * Lightning
+      * LightningGestureRecognizer
+      * VFit
+      * VGestureRecognizer
+      * InfinityFit
+      * InfinityGestureRecognizer
+      * HourglassFit
+      * HourglassGestureRecognizer
+      * LeafGestureRecognizer
+      * LineFit
+      * HorizontalGestureRecognizer
+      * VerticalGestureRecognizer
+      * CircleFit
+      * CircleGestureRecognizer
+    * Entities
+     * EntityManager
+     * Monster
+     * Sprout
+     * Flower
+     * Mushroom
+     * Froguana
+     * Eye
 
 * SKS
   * Main Scene
